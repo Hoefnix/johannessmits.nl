@@ -354,6 +354,65 @@
       margin-bottom: 0.6rem;
     }
 
+    .contact-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      padding: 2rem 2.2rem;
+      border-radius: 16px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      margin-bottom: 3.5rem;
+      text-align: center;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    .contact-card p {
+      max-width: 560px;
+      margin: 0 auto 1.4rem;
+    }
+
+    .contact-card p em {
+      color: #fff;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.75rem 1.8rem;
+      border-radius: 6px;
+      box-shadow: 0 0 20px rgba(226, 88, 34, 0.35);
+      transition: background-color 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .contact-card .coffee-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+      margin: 1.6rem auto 0;
+    }
+
+    .contact-card .coffee-note a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-card .coffee-note a:hover {
+      color: var(--accent-hover);
+    }
+
     footer {
       font-size: 0.85rem;
       color: var(--text-muted);
@@ -472,6 +531,17 @@
         <span class="novel-link">Visit the book page →</span>
       </div>
     </a>
+
+    <div class="section-title">Talk to the Author</div>
+    <div class="contact-card">
+      <p>
+        Finished <em>Nemesis</em> and have thoughts, theories or complaints about the ending? I'd love to hear them. Find me on Bluesky, where I post about writing, science fiction and whatever half-finished project I'm tinkering with this week.
+      </p>
+      <a class="contact-btn" href="https://bsky.app/profile/smitsky.nl" target="_blank" rel="me noopener noreferrer">Say hi on Bluesky · @smitsky.nl</a>
+      <p class="coffee-note">
+        Enjoyed the book? You can also <a href="https://ko-fi.com/smitsky" target="_blank" rel="noopener noreferrer">buy me a coffee on Ko-fi</a>. It probably turns into 3D&#8209;printer filament, but it's the thought that counts.
+      </p>
+    </div>
 
     <footer>
       © Johannes Smits. All rights reserved.
