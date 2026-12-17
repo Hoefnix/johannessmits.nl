@@ -464,6 +464,22 @@
         max-width: 130px;
       }
     }
+    .preorder-btn {
+      gap: 0;
+      background-color: var(--accent);
+      border-color: var(--accent);
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(226, 88, 34, 0.35);
+    }
+
+    @media (max-width: 480px) {
+      .preorder-btn .store-name { display: none; }
+    }
+
+    .preorder-btn:hover {
+      background-color: var(--accent-hover, #f06a35);
+      border-color: var(--accent-hover, #f06a35);
+    }
   </style>
   <!-- GoatCounter: privacy-friendly visitor stats, no cookies -->
   <script>
@@ -499,7 +515,7 @@
           After decades of devouring the genre, he realized the exact story he wanted to read did not exist yet, so he sat down and wrote it himself.
         </p>
         <p>
-          He lives in the Netherlands, taking complex systems seriously, but life considerably less so. <strong>Nemesis</strong> is his debut novel.
+          He lives in the Netherlands, taking complex systems seriously, but life considerably less so. <strong>Nemesis</strong> is his debut novel. The sequel, <strong>Counted</strong>, comes out on 1 January 2027.
         </p>
 
         <div class="buy-now-wrapper">
@@ -514,6 +530,8 @@
             <a data-goatcounter-click="home:apple-books" href="https://books.apple.com/nl/book/nemesis/id6791311382" target="_blank" rel="noopener noreferrer" class="retailer-link">Apple Books</a>
             <a data-goatcounter-click="home:google-play" href="https://play.google.com/store/books/details/Johannes_Smits_Nemesis?id=l18AEgAAQBAJ" target="_blank" rel="noopener noreferrer" class="retailer-link">Google Play Books</a>
           </div>
+
+          <a data-goatcounter-click="home:counted-apple-books" class="buy-btn preorder-btn" id="countedBtn" href="https://books.apple.com/nl/book/counted/id6847542078" target="_blank" rel="noopener noreferrer"><span id="countedVerb">Pre-order</span>&nbsp;Counted<span class="store-name">&nbsp;on Apple Books</span>&nbsp;→</a>
         </div>
       </div>
     </div>
@@ -530,7 +548,7 @@
     <a data-goatcounter-click="home:to-counted-site" class="novel-card" href="https://counted.johannessmits.nl/" target="_blank" rel="noopener noreferrer">
       <img src="https://counted.johannessmits.nl/cover.jpg" alt="Counted Book Cover" class="novel-cover">
       <div class="novel-info">
-        <span class="coming-soon-badge">Coming January 2027</span>
+        <span class="coming-soon-badge" id="countedBadge">Pre-order now · Out 1 January 2027</span>
         <h2>Counted</h2>
         <p>The ledger is open. Everything is counted.</p>
         <span class="novel-link">Visit the book page →</span>
@@ -554,6 +572,12 @@
   </div>
 
   <script>
+    // From release day on, the Counted pre-order wording becomes "out now".
+    if (new Date() >= new Date('2027-01-01T00:00:00')) {
+      document.getElementById('countedBadge').textContent = 'Out now';
+      document.getElementById('countedVerb').textContent = 'Buy';
+    }
+
     function toggleRetailers() {
       const btn = document.getElementById('buyBtn');
       const drawer = document.getElementById('retailersDrawer');
